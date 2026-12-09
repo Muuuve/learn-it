@@ -1,0 +1,79 @@
+.page {
+  display: grid;
+  justify-items: center;
+}
+
+.page h1 {
+  margin: 0 0 1rem;
+  width: 100%;
+  max-width: 560px;
+  text-align: center;
+}
+
+.profileBlock {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-soft);
+  display: grid;
+  gap: 1.25rem;
+  width: min(560px, 100%);
+  margin-inline: auto;
+}
+
+.page .ok,
+.page .error {
+  width: 100%;
+  max-width: 560px;
+  text-align: center;
+}
+
+.section {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.section h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.section label {
+  display: grid;
+  gap: 0.3rem;
+  font-size: 0.9rem;
+}
+
+.section input {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 0.6rem 0.7rem;
+}
+
+.section button {
+  border: 0;
+  background: var(--color-accent);
+  color: white;
+  border-radius: 999px;
+  padding: 0.6rem 0.95rem;
+  font-weight: 600;
+  width: fit-content;
+}
+
+.divider {
+  height: 1px;
+  background: var(--color-border);
+}
+
+.muted {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.ok {
+  color: var(--color-accent-dark);
+}
+
+.error {
+  color: var(--color-danger);
+}

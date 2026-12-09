@@ -1,0 +1,140 @@
+.page {
+  padding: 1.5rem 0 3rem;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.filters {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: 1.1rem;
+  box-shadow: var(--shadow-soft);
+  height: fit-content;
+}
+
+.filters h2 {
+  margin: 0 0 0.85rem;
+  font-size: 1.1rem;
+}
+
+.form {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.form label,
+.form fieldset {
+  display: grid;
+  gap: 0.35rem;
+  border: 0;
+  margin: 0;
+  padding: 0;
+  font-size: 0.9rem;
+}
+
+.form input[type='text'],
+.form input[type='number'],
+.form input:not([type]) {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 0.55rem 0.7rem;
+  background: white;
+}
+
+.check {
+  display: flex !important;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.apply,
+.reset {
+  border: 0;
+  border-radius: var(--radius-sm);
+  padding: 0.7rem 0.9rem;
+  font-weight: 600;
+}
+
+.apply {
+  background: var(--color-accent);
+  color: white;
+}
+
+.reset {
+  background: transparent;
+  color: var(--color-muted);
+}
+
+.content {
+  display: grid;
+  gap: 1rem;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.toolbar h1 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.toolbarRight {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: flex-end;
+  flex: 1 1 320px;
+}
+
+.sorts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  align-items: center;
+}
+
+.sort,
+.sortActive {
+  border: 1px solid var(--color-border);
+  background: white;
+  border-radius: 999px;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.sortActive {
+  background: var(--color-accent-soft);
+  border-color: var(--color-accent);
+  color: var(--color-accent-dark);
+}
+
+.orderMark {
+  font-weight: 700;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+  align-items: stretch;
+}
+
+.error {
+  color: var(--color-danger);
+}
+
+@media (min-width: 900px) {
+  .page {
+    grid-template-columns: 260px 1fr;
+    align-items: start;
+  }
+}

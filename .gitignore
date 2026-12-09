@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+*.egg-info/
+.mypy_cache/
+backend/media/**
+!backend/media/.gitkeep
+backend/certificates/**
+!backend/certificates/.gitkeep
